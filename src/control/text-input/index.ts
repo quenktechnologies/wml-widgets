@@ -162,6 +162,9 @@ export class TextInput
             readOnly: this.attrs && this.attrs.readOnly === true ? true : null,
 
             onkeydown: (e: KeyboardEvent) => {
+                // Leave shortcuts to the browser. Shift can still produce text.
+                if (e.ctrlKey || e.metaKey || e.altKey) return;
+
                 if (e.key.length === 1) {
                     let value = (<HTMLInputElement>e.target).value || '';
 
