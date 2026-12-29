@@ -9,6 +9,7 @@
   className={{@values.className}}
   current={{@values.current}}
   total={{@values.total}}
+  hideDisabled={{@attrs.hideDisabled}}
   onChange={{@values.onChange}}>
 
   {% for idx in @values.pages %}

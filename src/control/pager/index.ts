@@ -50,6 +50,12 @@ export interface PagerAttrs extends HTMLElementAttrs {
     nextText?: string;
 
     /**
+     * hideDisabled hides the previous and next links when they are disabled.
+     * By default both links remain visible.
+     */
+    hideDisabled?: boolean;
+
+    /**
      * onChange handler.
      */
     onChange?: (e: PageSelectedEvent) => void;

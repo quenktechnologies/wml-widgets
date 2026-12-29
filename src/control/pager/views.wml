@@ -6,27 +6,31 @@
 
   <ul>
 
-    <li class={{@values.previous.className}}>
+    {% if !(@attrs.hideDisabled && @values.previous.isDisabled()) %}
+      <li class={{@values.previous.className}}>
 
-      <Link
-        className="-ww-no-decoration"
-        text={{@values.previous.text}}
-        disabled={{@values.previous.isDisabled()}}
-        onClick={{@values.previous.onClick}} />
+        <Link
+          className="-ww-no-decoration"
+          text={{@values.previous.text}}
+          disabled={{@values.previous.isDisabled()}}
+          onClick={{@values.previous.onClick}} />
 
-    </li>
+      </li>
+    {% endif %}
 
     {{...@children}}
 
-    <li class={{@values.next.className}}>
+    {% if !(@attrs.hideDisabled && @values.next.isDisabled()) %}
+      <li class={{@values.next.className}}>
 
-      <Link
-        className="-ww-no-decoration"
-        text={{@values.next.text}}
-        disabled={{@values.next.isDisabled()}}
-        onClick={{@values.next.onClick}} />
+        <Link
+          className="-ww-no-decoration"
+          text={{@values.next.text}}
+          disabled={{@values.next.isDisabled()}}
+          onClick={{@values.next.onClick}} />
 
-    </li>
+      </li>
+    {% endif %}
 
   </ul>
 
