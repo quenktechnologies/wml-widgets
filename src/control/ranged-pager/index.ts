@@ -90,7 +90,11 @@ export class RangedPager extends Component<RangedPagerAttrs> {
         // XXX: There is a bug in wml that prevents invalidating a view whose
         // root is another wml widget. This view will not have a parent element
         // so we must invalidate the Pager view.
-        getById<Pager>(this.view, 'pager').map(w => w.view.invalidate());
+        getById<Pager>(this.view, 'pager').map(w => {
+            // A page number can change the current page outside the Pager.
+            w.values.current = this.values.current;
+            w.view.invalidate();
+        });
 
         if (this.attrs.onChange)
             this.attrs.onChange(
