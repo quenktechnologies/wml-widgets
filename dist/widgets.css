@@ -3095,7 +3095,8 @@ button.ww-close {
 .ww-tag + .ww-tag {
   margin-left: 0.2em;
 }
-a.ww-tag:hover,
+a.ww-tag[href]:hover,
+a.ww-tag.-hoverable:hover,
 a.ww-tag:focus {
   color: #fff;
   text-decoration: none;
@@ -3109,7 +3110,9 @@ a.ww-tag:focus {
   background-color: #e6e6e6;
   border: 1px solid #e6e6e6;
 }
-.ww-tag.-default:hover {
+.ww-tag.-default.-hoverable:hover,
+.ww-tag.-default.ww-tag-control:hover,
+a.ww-tag.-default[href]:hover {
   background-color: #cdcdcd;
 }
 .ww-tag.-default[href] :focus {
@@ -3120,7 +3123,9 @@ a.ww-tag:focus {
   background-color: #337ab7;
   border: 1px solid #337ab7;
 }
-.ww-tag.-primary:hover {
+.ww-tag.-primary.-hoverable:hover,
+.ww-tag.-primary.ww-tag-control:hover,
+a.ww-tag.-primary[href]:hover {
   background-color: #285f8f;
 }
 .ww-tag.-primary[href] :focus {
@@ -3131,7 +3136,9 @@ a.ww-tag:focus {
   background-color: #5cb85c;
   border: 1px solid #5cb85c;
 }
-.ww-tag.-success:hover {
+.ww-tag.-success.-hoverable:hover,
+.ww-tag.-success.ww-tag-control:hover,
+a.ww-tag.-success[href]:hover {
   background-color: #449d44;
 }
 .ww-tag.-success[href] :focus {
@@ -3142,7 +3149,9 @@ a.ww-tag:focus {
   background-color: #5bc0de;
   border: 1px solid #5bc0de;
 }
-.ww-tag.-info:hover {
+.ww-tag.-info.-hoverable:hover,
+.ww-tag.-info.ww-tag-control:hover,
+a.ww-tag.-info[href]:hover {
   background-color: #31b0d5;
 }
 .ww-tag.-info[href] :focus {
@@ -3153,7 +3162,9 @@ a.ww-tag:focus {
   background-color: #f0ad4e;
   border: 1px solid #f0ad4e;
 }
-.ww-tag.-warning:hover {
+.ww-tag.-warning.-hoverable:hover,
+.ww-tag.-warning.ww-tag-control:hover,
+a.ww-tag.-warning[href]:hover {
   background-color: #ec971f;
 }
 .ww-tag.-warning[href] :focus {
@@ -3164,7 +3175,9 @@ a.ww-tag:focus {
   background-color: #d9534f;
   border: 1px solid #d9534f;
 }
-.ww-tag.-error:hover {
+.ww-tag.-error.-hoverable:hover,
+.ww-tag.-error.ww-tag-control:hover,
+a.ww-tag.-error[href]:hover {
   background-color: #c9302c;
 }
 .ww-tag.-error[href] :focus {

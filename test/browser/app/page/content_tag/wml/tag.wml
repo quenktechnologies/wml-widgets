@@ -23,6 +23,17 @@
 
       </p>
 
+      <h2>Hoverable tags</h2>
+
+      {% for v in @values.styles %}
+
+        <Tag
+          className="-hoverable"
+          style={{v}}
+          text={{v|@values.capitalize}} />
+
+      {% endfor %}
+
    </Demo>
 
 </Demo>
