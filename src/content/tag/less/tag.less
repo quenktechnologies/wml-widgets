@@ -23,7 +23,8 @@
     }
 
     a& {
-        &:hover,
+        &[href]:hover,
+        &.__HOVERABLE__:hover,
         &:focus {
             color: @tag-link-hover-color;
             text-decoration: none;
@@ -65,7 +66,9 @@
     background-color: @background;
     border: 1px solid @border;
 
-    &:hover {
+    &.__HOVERABLE__:hover,
+    &.__TAG_CONTROL__:hover,
+    a&[href]:hover {
         background-color: darken(@background, 10%);
     }
 
